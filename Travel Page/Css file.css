@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    background-image: url('https://assets.ccbp.in/frontend/intermediate-rwd/travel-sm-bg.png');
+    background-size: cover;
+}
+
+.cont {
+    display: flex;
+    flex-direction: column;
+
+    color: white;
+    text-align: center;
+    font-family: "Roboto";
+}
+
+h1 {
+    padding: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+p {}
+
+button {
+    border-radius: 20px;
+    width: 60%;
+    align-self: center;
+    padding: 15px;
+    margin: 20px;
+    font-family: "Open Sans";
+    font-weight: bolder;
+    background-color: color;
+    border: white solid 2px;
+
+}
+
+.button2 {
+    background-color: transparent;
+    color: white;
+}
+
+@media (min-width :768px) {
+    body {
+        background-image: url('https://assets.ccbp.in/frontend/intermediate-rwd/travel-md-bg.png');
+        background-size: cover;
+
+    }
+
+    .cont2 {
+        display: flex;
+        flex-direction: row;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+
+}
