@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delish Dine</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans text-black">
+  <header id="home" class="bg-[#1d4ed8] text-white">
+    <div class="container grid px-4 md:grid-cols-[1fr_auto]">
+      <p class="text-3xl font-bold">Delish Dine</p>
+      <nav aria-label="Main navigation"
+           class="mt-2 grid gap-4 text-center md:mt-0 md:grid-flow-col md:gap-6">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-[#bfdbfe]">
+      <div class="container grid gap-y-14 px-6 py-6
+                  lg:min-h-[500px] lg:grid-cols-3 lg:items-start lg:gap-x-20">
+
+        <div class="rounded-lg bg-[#e5e7eb] p-4 lg:min-h-[300px]">
+          <h1 class="text-3xl font-bold md:text-4xl">Welcome to Delish Dine</h1>
+          <p class="mt-4 text-lg">Famous for our mouthwatering dishes.</p>
+          <ul class="mt-4 list-disc pl-5">
+            <li>Unique Recipes</li>
+            <li>Fresh Ingredients</li>
+            <li>Top-rated Chefs</li>
+            <li>Perfect Ambience</li>
+          </ul>
+        </div>
+
+        <img
+          src="https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat_modern_responsive_web_design/niat_coding_questions/tailwind_css_part3_img_1.jpg"
+          alt="Chef welcoming guests"
+          class="h-48 w-48 justify-self-center rounded-full border-4
+                 border-yellow-500 object-cover shadow-lg md:h-40 md:w-40 lg:-mt-6"
+        >
+
+        <div id="about"
+             class="rounded-lg bg-[#e5e7eb] px-4 pt-4 pb-7 shadow-lg lg:min-h-[300px]">
+          <h2 class="text-xl font-bold">About Delish Dine</h2>
+          <p class="mt-2 text-gray-700">
+            Delish Dine is a perfect destination for food lovers, offering a unique
+            culinary experience. Our focus is on quality, taste, and hospitality.
+          </p>
+          <div class="mt-7 text-center">
+            <a href="#contact" class="inline-block rounded-md bg-amber-500 font-bold">
+              Reserve Now
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="menu" aria-label="Restaurant highlights" class="bg-[#e5e7eb]">
+      <div class="container grid grid-cols-2 gap-8 px-4 py-10 lg:grid-cols-4">
+
+        <figure>
+          <img src="https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat_modern_responsive_web_design/niat_coding_questions/tailwind_css_part3_img_2.jpg"
+               alt="Two printed restaurant menus" class="h-48 w-full object-fill">
+          <figcaption class="mt-2 text-center font-bold text-gray-700">
+            Multi-Cuisine Menu
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat_modern_responsive_web_design/niat_coding_questions/tailwind_css_part3_img_3.jpg"
+               alt="Fresh vegetables and herbs" class="h-48 w-full object-fill">
+          <figcaption class="mt-2 text-center font-bold text-gray-700">
+            Fresh Ingredients
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat_modern_responsive_web_design/niat_coding_questions/tailwind_css_part3_img_4.jpg"
+               alt="Chef giving two thumbs up" class="h-48 w-full object-fill">
+          <figcaption class="mt-2 text-center font-bold text-gray-700">
+            Top-Rated Chefs
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat_modern_responsive_web_design/niat_coding_questions/tailwind_css_part3_img_5.jpg"
+               alt="A warmly lit restaurant table" class="h-48 w-full object-fill">
+          <figcaption class="mt-2 text-center font-bold text-gray-700">
+            Perfect Ambience
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-[#1d4ed8] text-white">
+    <div class="container px-4 text-center">
+      <p>2024 Delish Dine. All Rights Reserved.</p>
+      <p>123 Food Street, Tech Town, India | Phone: +91 9848023456</p>
+    </div>
+  </footer>
+</body>
+</html>
